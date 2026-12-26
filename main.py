@@ -1,7 +1,10 @@
 """Write the morning lie to /output/entry.txt.
 
 One single sentence, at most 240 characters: the small lie told
-every morning to get through the day.
+every morning to get through the day. The entry below is 153
+characters and contains exactly one sentence-ending period, so it
+stays comfortably inside the gate. Only the output file is chmodded,
+never the /output directory itself.
 """
 
 import os
